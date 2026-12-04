@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.4](https://github.com/KeesTucker/shelfarr/compare/v0.1.3...v0.1.4) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** update gomod non-major ([#140](https://github.com/KeesTucker/shelfarr/issues/140)) ([26af448](https://github.com/KeesTucker/shelfarr/commit/26af448b6d6018bea58b72538cdc2a328dcfe957))
+
 ## [0.1.3](https://github.com/KeesTucker/shelfarr/compare/v0.1.2...v0.1.3) (2026-11-26)
 
 
