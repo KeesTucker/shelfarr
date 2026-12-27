@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.5](https://github.com/KeesTucker/shelfarr/compare/v0.1.4...v0.1.5) (2026-12-27)
+
+
+### Bug Fixes
+
+* bump go to 1.27.5 for net/http vulns ([#144](https://github.com/KeesTucker/shelfarr/issues/144)) ([8cf2b79](https://github.com/KeesTucker/shelfarr/commit/8cf2b7918cc3cb83922fff7807a1fa464c5f3539))
+* **deps:** update module golang.org/x/crypto to v0.60.0 ([#142](https://github.com/KeesTucker/shelfarr/issues/142)) ([515f1a8](https://github.com/KeesTucker/shelfarr/commit/515f1a898a9fb3cfcab93bcf8753d2e69375b365))
+
 ## [0.1.4](https://github.com/KeesTucker/shelfarr/compare/v0.1.3...v0.1.4) (2026-12-04)
 
 
