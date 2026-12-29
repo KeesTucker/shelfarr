@@ -27,8 +27,8 @@
     "vite": "^8.2.0"
   },
   "dependencies": {
-    "@fontsource/eb-garamond": "^5.3.0",
-    "@fontsource/playfair-display": "^5.3.0",
+    "@fontsource/eb-garamond": "^6.0.0",
+    "@fontsource/playfair-display": "^6.0.0",
     "bits-ui": "^2.16.3",
     "clsx": "^2.1.1",
     "lucide-svelte": "^1.0.0",
