@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.6](https://github.com/KeesTucker/shelfarr/compare/v0.1.5...v0.1.6) (2026-12-29)
+
+
+### Bug Fixes
+
+* **deps:** update fontsource monorepo to v6 ([#149](https://github.com/KeesTucker/shelfarr/issues/149)) ([a1070d4](https://github.com/KeesTucker/shelfarr/commit/a1070d45af59eb1e411fe6013cdf33590afd7256))
+
 ## [0.1.5](https://github.com/KeesTucker/shelfarr/compare/v0.1.4...v0.1.5) (2026-12-27)
 
 
